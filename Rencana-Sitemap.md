@@ -1,7 +1,7 @@
-Home Page
-About
-Call for Sponsor
-Call for Speaker
+* Home Page
+* About
+* Call for Sponsor
+* Call for Speaker
   - Nama
   - Nama Perusahaan
   - Jabatan
@@ -13,7 +13,7 @@ Call for Speaker
   - Sektor
   - Judul Topik
 
-Call for Coacher
+* Call for Coacher
   - Nama
   - Nama Perusahaan
   - Jabatan
@@ -25,14 +25,14 @@ Call for Coacher
   - Sektor
   - Judul Topik
 
-Call for Volunteer
+* Call for Volunteer
   - Nama
   - Email
   - Handphone/WA/TG
   - Bidang yang ingin dibantu
   - 
 
-Call for Attendant
+* Call for Attendant
   - Nama
   - Nama Perusahaan
   - Jabatan
@@ -41,13 +41,13 @@ Call for Attendant
   - Handphone/WA/TG
   - Saran
 
-Location 
+* Location 
 
-FAQ
+* FAQ
 
-Blog
+* Blog
 
-Contact: 
+* Contact: 
   - email: info@smesummit.id
   - Nama: Salma Salsabila
   - Handphone: +62 895-3363-09253
