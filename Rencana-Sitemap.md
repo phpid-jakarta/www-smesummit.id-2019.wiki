@@ -3,6 +3,7 @@
 * Call for Sponsor
   - Nama
   - Nama Perusahaan
+  - Company URL
   - Jabatan
   - Email
   - Handphone/WA/TG
@@ -12,6 +13,7 @@
 * Call for Speaker
   - Nama
   - Nama Perusahaan
+  - Company/Personal URL
   - Jabatan
   - Email
   - Photo
@@ -25,6 +27,7 @@
 * Call for Coacher
   - Nama
   - Nama Perusahaan
+  - Personal/Company URL
   - Jabatan
   - Email
   - Photo
